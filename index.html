@@ -1,0 +1,114 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web浏览器 - 浏览器就选Web | 官方下载</title>
+<meta name="description" content="Web浏览器最纯粹的浏览体验，快速、安全、简洁。下载Web浏览器，浏览器就选Web。">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="keywords" content="Web浏览器,Web浏览器下载,纯粹浏览器,简洁浏览器,快速浏览器">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;background:#1a1a1a;color:#d4d4d4;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:14px 48px;display:flex;align-items:center;justify-content:space-between;background:rgba(26,26,26,.95);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(59,130,246,.06)}
+.nav-logo{display:flex;align-items:center;gap:8px;font-size:20px;font-weight:700;color:#fff}
+.nav-logo svg{width:24px;height:24px}
+.nav-logo .hl{color:#3b82f6}
+.nav-dl{display:flex;gap:8px}
+.nav-dl a{padding:6px 18px;border-radius:6px;font-size:12px;font-weight:600;transition:all .25s;white-space:nowrap}
+.nav-dl .btn-pc{background:#3b82f6;color:#fff}
+.nav-dl .btn-pc:hover{background:#2563eb}
+.nav-dl .btn-mb{background:rgba(255,255,255,.04);color:#737373;border:1px solid rgba(255,255,255,.05)}
+.nav-dl .btn-mb:hover{background:rgba(255,255,255,.07);color:#fff}
+.hero{min-height:100vh;display:flex;align-items:center;padding:90px 48px 50px;position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 50% 40% at 50% 30%,rgba(59,130,246,.03) 0%,transparent 45%);pointer-events:none}
+.hero-inner{position:relative;z-index:2;max-width:800px;width:100%;margin:0 auto;text-align:center}
+.hero-badge{display:inline-flex;align-items:center;gap:5px;padding:4px 16px;border-radius:6px;font-size:11px;font-weight:600;background:rgba(59,130,246,.06);color:#60a5fa;border:1px solid rgba(59,130,246,.08);margin-bottom:18px}
+.hero h1{font-size:clamp(36px,5.5vw,56px);font-weight:800;line-height:1.08;margin-bottom:10px;color:#fff}
+.hero h1 .hl{color:#3b82f6}
+.hero h1 .dot{color:#3b82f6}
+.hero-sub{font-size:clamp(14px,1.6vw,16px);color:#737373;max-width:420px;margin:0 auto 6px;line-height:1.7}
+.hero-sub2{font-size:13px;color:#3f3f46;margin-bottom:28px}
+.hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.hero-btns a{display:inline-flex;align-items:center;gap:8px;padding:12px 30px;border-radius:6px;font-size:14px;font-weight:700;transition:all .3s}
+.hero-btns .dl-pc{background:#3b82f6;color:#fff;box-shadow:0 3px 12px rgba(59,130,246,.08)}
+.hero-btns .dl-pc:hover{transform:translateY(-2px);background:#2563eb}
+.hero-btns .dl-mb{background:rgba(255,255,255,.06);color:#d4d4d4;border:1px solid rgba(255,255,255,.05)}
+.hero-btns .dl-mb:hover{background:rgba(255,255,255,.08)}
+.hero-btns svg{width:16px;height:16px}
+.section{padding:80px 48px}
+.section-title{text-align:center;font-size:clamp(22px,3vw,32px);font-weight:700;color:#f1f5f9;margin-bottom:6px}
+.section-sub{text-align:center;font-size:13px;color:#525252;max-width:460px;margin:0 auto 32px}
+.web-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;max-width:860px;margin:0 auto}
+.web-card{padding:28px 22px;background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.04);border-radius:8px;text-align:center;transition:all .3s}
+.web-card:hover{transform:translateY(-4px);border-color:rgba(59,130,246,.06);background:rgba(59,130,246,.02)}
+.web-card .wi{width:36px;height:36px;margin:0 auto 10px;display:flex;align-items:center;justify-content:center;color:#60a5fa}
+.web-card h4{font-size:14px;font-weight:700;color:#e2e8f0;margin-bottom:4px}
+.web-card p{font-size:12px;color:#525252;line-height:1.5}
+.dl-section{text-align:center;padding:80px 48px}
+.dl-inner{max-width:520px;margin:0 auto}
+.dl-inner h2{font-size:clamp(20px,2.8vw,28px);font-weight:700;color:#f1f5f9;margin-bottom:6px}
+.dl-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.dl-btns a{display:inline-flex;align-items:center;gap:8px;padding:12px 30px;border-radius:6px;font-size:14px;font-weight:700;min-width:160px;justify-content:center;transition:all .3s}
+.dl-btns .dl-pc-big{background:#3b82f6;color:#fff;box-shadow:0 3px 12px rgba(59,130,246,.08)}
+.dl-btns .dl-pc-big:hover{transform:translateY(-3px);background:#2563eb}
+.dl-btns .dl-mb-big{background:rgba(255,255,255,.06);color:#d4d4d4;border:1px solid rgba(255,255,255,.05)}
+.dl-btns .dl-mb-big:hover{background:rgba(255,255,255,.08);transform:translateY(-3px)}
+.dl-btns svg{width:16px;height:16px}.dl-note{font-size:10px;color:#3f3f46;margin-top:12px}
+.footer{padding:24px 48px;text-align:center;border-top:1px solid rgba(255,255,255,.03)}
+.footer p{font-size:11px;color:#3f3f46;line-height:1.8}
+.footer a{color:#525252;transition:color .2s}
+.footer a:hover{color:#737373}
+@media(max-width:900px){
+.nav{padding:12px 20px}.hero{padding:72px 20px 40px}.web-grid{grid-template-columns:1fr;max-width:360px}.section{padding:56px 20px}
+}
+@media(max-width:480px){
+.nav{padding:10px 14px}.nav-logo{font-size:17px}.nav-dl a{padding:4px 12px;font-size:11px}.hero{padding:56px 14px 36px}.hero h1{font-size:30px}.hero-btns{flex-direction:column;align-items:center}.hero-btns a{width:100%;justify-content:center}.section{padding:40px 14px}.dl-btns{flex-direction:column;align-items:center}.dl-btns a{width:100%}.footer{padding:16px 14px}
+}
+</style>
+</head>
+<body>
+<nav class="nav">
+    <a href="/" class="nav-logo"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#3b82f6" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="#3b82f6" stroke-width="1"/><circle cx="12" cy="12" r="1.5" fill="#3b82f6" opacity=".4"/><path d="M12 2a15 15 0 010 20" stroke="#3b82f6" stroke-width=".8" opacity=".3"/><path d="M12 2a15 15 0 000 20" stroke="#3b82f6" stroke-width=".8" opacity=".3"/></svg><span class="hl">Web</span>浏览器</a>
+    <div class="nav-dl">
+        <a href="https://www.xiazai.889988.info/" rel="nofollow noopener noreferrer" target="_blank" class="btn-pc">PC端下载</a>
+        <a href="https://www.xiazai.889988.info/" rel="nofollow noopener noreferrer" target="_blank" class="btn-mb">移动端下载</a>
+    </div>
+</nav>
+<section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-inner">
+        <div class="hero-badge">WEB · 纯粹的浏览</div>
+        <h1>浏览器<br>就选<span class="hl">Web</span><span class="dot">.</span></h1>
+        <p class="hero-sub">最纯粹的浏览体验——快速、安全、简洁<br>不花哨、不臃肿，浏览器就该这样</p>
+        <p class="hero-sub2">支持 Windows / macOS / iOS / Android</p>
+        <div class="hero-btns">
+            <a href="https://www.xiazai.889988.info/" rel="nofollow noopener noreferrer" target="_blank" class="dl-pc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="9" y1="6" x2="15" y2="6"/></svg>PC端下载</a>
+            <a href="https://www.xiazai.889988.info/" rel="nofollow noopener noreferrer" target="_blank" class="dl-mb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>移动端下载</a>
+        </div>
+    </div>
+</section>
+<section class="section">
+    <h2 class="section-title">Web三重</h2>
+    <p class="section-sub">三重承诺，纯粹浏览</p>
+    <div class="web-grid">
+        <div class="web-card"><div class="wi"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10"/></svg></div><h4>快速响应</h4><p>轻量化引擎，启动快、加载快、响应快。不拖沓，不等待，Web就是快。</p></div>
+        <div class="web-card"><div class="wi"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h4>安全可靠</h4><p>内置多重防护，浏览安全无忧。隐私保护默认开启，您的数据只属于您。</p></div>
+        <div class="web-card"><div class="wi"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div><h4>简洁易用</h4><p>大道至简，界面干净、操作直观。即开即用，无需学习，回归浏览的本质。</p></div>
+    </div>
+</section>
+<section class="dl-section">
+    <div class="dl-inner">
+        <h2>下载 Web 浏览器</h2>
+        <div class="dl-btns">
+            <a href="https://www.xiazai.889988.info/" rel="nofollow noopener noreferrer" target="_blank" class="dl-pc-big"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 002 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/></svg>PC端下载</a>
+            <a href="https://www.xiazai.889988.info/" rel="nofollow noopener noreferrer" target="_blank" class="dl-mb-big"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>移动端下载</a>
+        </div>
+        <p class="dl-note">下载即表示同意 用户协议 和 隐私政策</p>
+    </div>
+</section>
+<footer class="footer"><p>&copy; 2026 Web浏览器 All Rights Reserved.</p><p style="margin-top:4px"><a href="#">隐私政策</a> · <a href="#">用户协议</a> · <a href="#">联系我们</a></p></footer>
+<script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js"></script><script>LA.init({id:"Ju40pEfBnabx2cSK",ck:"Ju40pEfBnabx2cSK"})</script>
+</body>
+</html>
